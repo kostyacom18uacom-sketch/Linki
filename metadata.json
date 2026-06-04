@@ -1,0 +1,8 @@
+{
+  "name": "MotherDuck Banner Generator",
+  "description": "A neo-brutalist LinkedIn banner generator with Material-inspired motion and a custom visual engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
